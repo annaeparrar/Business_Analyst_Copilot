@@ -1,14 +1,78 @@
-# Business_Analyst_Copilot
-O Business Analyst Copilot é uma solução de apoio à Análise de Negócios que utiliza Inteligência Artificial Generativa, Notion e uma abordagem modular baseada em seis Skills especializadas para transformar informações dispersas em análises estruturadas, requisitos rastreáveis, processos documentados e decisões mais consistentes.
+# Business Analyst Copilot \| Orquestração e Método
 
-### Assistente de Business Analysis com orquestração de habilidades e rastreabilidade no Notion
+### Da necessidade de negócio à análise estruturada, com método, evidência e rastreabilidade
 
-> **Status:** MVP metodológico estruturado e validado em sete rodadas de
-> teste.\
-> **Custom Agent do Notion:** ainda não publicado; a criação exige plano
-> Notion compatível.\
-> **Demonstração:** cenário inteiramente fictício. Nenhum dado pessoal,
-> confidencial ou registro do Planner original é utilizado.
+> Solução metodológica de apoio à Análise de Negócios que combina
+> Inteligência Artificial Generativa, Notion e seis Skills
+> especializadas para estruturar diagnósticos, processos, requisitos,
+> integrações, riscos e validações.
+
+[![Business
+Analysis](https://img.shields.io/badge/Business%20Analysis-Methodology-17365D)](#)
+[![Generative
+AI](https://img.shields.io/badge/Generative%20AI-Applied-5B7DB1)](#)
+[![Status](https://img.shields.io/badge/Status-MVP%20tested-success)](#)
+
+**Status do projeto:** MVP metodológico estruturado e avaliado em sete
+rodadas de teste.
+
+**Implementação:** Notion AI Chat, páginas de instruções e Skills,
+Planner relacional e ChatGPT como ambiente de apoio ao desenho e à
+validação. O Notion Custom Agent ainda não foi publicado e não existe
+integração automática entre ChatGPT e as bases do Notion.
+
+**Demonstração:** cenário inteiramente fictício. Nenhum dado pessoal,
+confidencial ou registro do Planner privado original é utilizado.
+
+------------------------------------------------------------------------
+
+## Visão executiva
+
+O Business Analyst Copilot foi concebido para enfrentar um desafio
+recorrente em projetos de tecnologia: transformar informações
+fragmentadas e necessidades pouco estruturadas em entregáveis de
+Business Analysis claros, verificáveis e conectados entre si.
+
+A solução aplica uma abordagem modular. A partir da necessidade
+apresentada, seleciona e combina Skills especializadas, organiza a
+análise e preserva a rastreabilidade entre objetivo, processo, regra de
+negócio, requisito, integração, risco, entregável, evidência e decisão.
+
+### Valor entregue
+
+-   Estruturação de problemas e objetivos antes da definição da solução.
+-   Organização de processos AS-IS e propostas TO-BE.
+-   Requisitos funcionais e não funcionais com critérios de aceite
+    verificáveis.
+-   Levantamento de integrações e dependências sem presumir detalhes
+    técnicos.
+-   Identificação e acompanhamento de riscos, impedimentos e pendências.
+-   Apoio ao monitoramento de entregáveis, evidências e decisões.
+
+### Princípios de concepção
+
+**Método antes da ferramenta.** A IA é orientada por contexto, processo
+e critérios de qualidade.
+
+**Rastreabilidade por design.** As análises são conectadas para reduzir
+perda de contexto entre etapas.
+
+**Transparência da informação.** O método diferencia `Confirmado`,
+`Premissa`, `Pendente`, `Recomendação` e `Decisão`.
+
+**Validação humana.** Recomendações não são tratadas como decisões
+aprovadas, e o assistente não substitui a validação das áreas
+responsáveis.
+
+## Navegação
+
+-   [Problema e proposta de valor](#1-problema-que-o-assistente-resolve)
+-   [Tecnologias e recursos](#2-recursos-utilizados-notion-e-chatgpt)
+-   [Método e governança da informação](#3-instruções-aplicadas)
+-   [Arquitetura funcional das Skills](#5-habilidades-skills)
+-   [Planner e modelo de organização](#4-estrutura-do-planner)
+-   [Demonstração prática](#6-demonstração-prática----cenário-fictício)
+-   [Limitações e roadmap](#7-limitações-e-próximos-passos)
 
 ------------------------------------------------------------------------
 
@@ -609,24 +673,24 @@ presumido.
   -----------------------------------------------------------------------
   Skill                               Contribuição
   ----------------------------------- -----------------------------------
-  01 --- Diagnóstico e Planejamento   Estruturou problema, objetivo,
-                                      escopo e pendências
+  **01 --- Diagnóstico e              Estruturou problema, objetivo,
+  Planejamento**                      escopo e pendências.
 
-  02 --- Processos e Regras de        Propôs o fluxo TO-BE e identificou
-  Negócio                             exceção
+  **02 --- Processos e Regras de      Propôs o fluxo TO-BE e identificou
+  Negócio**                           exceções.
 
-  03 --- Requisitos Funcionais e Não  Organizou requisitos e critérios de
-  Funcionais                          aceite
+  **03 --- Requisitos Funcionais e    Organizou requisitos e critérios de
+  Não Funcionais**                    aceite.
 
-  04 --- Integrações e Soluções       Identificou integrações a
-                                      investigar sem inventar detalhes
-                                      técnicos
+  **04 --- Integrações e Soluções**   Identificou integrações a
+                                      investigar, sem presumir detalhes
+                                      técnicos.
 
-  05 --- Riscos e Impedimentos        Identificou riscos e respostas
-                                      propostas
+  **05 --- Riscos e Impedimentos**    Identificou riscos e respostas
+                                      propostas.
 
-  06 --- Monitoramento e Validação    Organizou evidências e critérios de
-                                      validação
+  **06 --- Monitoramento e            Organizou evidências e critérios de
+  Validação**                         validação.
   -----------------------------------------------------------------------
 
 **Síntese:** uma solicitação inicial foi convertida em diagnóstico,
@@ -636,43 +700,7 @@ seis Skills e a possibilidade de organizar os resultados no Planner.
 
 ------------------------------------------------------------------------
 
-## 7. Evidências para o portfólio
-
-As capturas devem ser produzidas em um **workspace de demonstração
-separado**, usando exclusivamente dados fictícios. Não publicar capturas
-do Planner privado original.
-
-### Capturas recomendadas
-
-1.  Visão geral do Planner fictício, com as seis bases.
-2.  Base Projetos com `ASD-PORTAL-001`.
-3.  Base Plano de Ação com atividades fictícias por etapa e status.
-4.  Base Riscos e Pendências com riscos vinculados ao projeto.
-5.  Uma Skill respondendo ao prompt de demonstração, evidenciando
-    seleção e contribuição.
-6.  Matriz que conecte objetivo, processo, requisito, risco e validação.
-
-**Não foram inseridos prints simulados:** as imagens devem ser
-capturadas após a criação do ambiente fictício e devem representar telas
-reais.
-
-### Prompt para gerar a evidência da Skill
-
-``` text
-Analise o projeto fictício ASD-PORTAL-001.
-Comece pelo diagnóstico e identifique quais Skills devem ser utilizadas.
-Combine as habilidades necessárias para apresentar objetivo, escopo,
-processo TO-BE, requisitos iniciais, integrações a investigar, riscos
-e critérios de validação.
-
-Diferencie Confirmado, Premissa, Pendente e Recomendação.
-Não invente responsáveis, datas, indicadores ou detalhes técnicos.
-Não crie nem altere registros no Notion durante esta demonstração.
-```
-
-------------------------------------------------------------------------
-
-## 8. Limitações e próximos passos
+## 7. Limitações e próximos passos
 
 ### Limitação atual
 
@@ -694,36 +722,3 @@ acesso externo a um Custom Agent publicado.
 6.  Revisar consumo, custos, governança e continuidade.
 
 ------------------------------------------------------------------------
-
-## 9. Conclusão
-
-O Business Analyst Copilot apresenta uma abordagem modular para apoiar
-Business Analysis, combinando diagnóstico, processos, requisitos,
-integrações, riscos e monitoramento.
-
-Seu diferencial está na orquestração por Skills, na disciplina sobre a
-qualidade da informação e na rastreabilidade das análises. O Planner
-complementa o método ao organizar registros e relações.
-
-O MVP metodológico foi estruturado e submetido a sete rodadas de teste.
-A publicação como Custom Agent e a validação do acesso externo
-permanecem como próximas etapas.
-
-**Business Analyst Copilot --- da necessidade de negócio à análise
-estruturada, com método, evidência e rastreabilidade.**
-
-------------------------------------------------------------------------
-
-## 10. Checklist antes da publicação
-
--   [ ] Revisar o README para confirmar ausência de dados reais ou
-    confidenciais.
--   [ ] Criar repositório público, por exemplo
-    `business-analyst-copilot`.
--   [ ] Adicionar este arquivo como `README.md`.
--   [ ] Criar Planner separado para demonstração com dados fictícios.
--   [ ] Capturar telas reais do Planner de demonstração.
--   [ ] Capturar resposta real de uma Skill ao prompt de demonstração.
--   [ ] Conferir que nenhuma captura revela páginas ou dados privados.
--   [ ] Publicar o repositório e testar o link em janela anônima.
--   [ ] Enviar o link público como entrega.
